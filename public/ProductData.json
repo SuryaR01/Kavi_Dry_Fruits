@@ -1,0 +1,3428 @@
+[
+  {
+    "id": 1,
+    "name": "California Almonds",
+    "category": "Nuts",
+    "subcategory" : "Almonds",
+    "offer" : 50,
+    "images": [
+      "/src/assets/images/images/Product/p5.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 360,
+    "rating": 4.7,
+    "description": "California Almonds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Helps in digestion",
+      "Supports weight management",
+      "Good for brain function",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-23"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-18"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-19"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-21"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-16"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Almonds",
+    "category": "Nuts",
+    "subcategory" : "Almonds",
+    "offer" : 25,
+    "images": [
+      "/src/assets/images/images/Product/p9.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 373,
+    "rating": 4.5,
+    "description": "Almonds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Supports weight management",
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Strengthens bones",
+      "Good for brain function",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-24"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cashews",
+    "category": "Nuts",
+    "subcategory" : "Almonds",
+    "offer" : 30,
+   "images": [
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 273,
+    "rating": 4.4,
+    "description": "Cashews are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Good for brain function",
+      "Supports weight management",
+      "Boosts heart health",
+      "Strengthens bones"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-06"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-11"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-19"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-30"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-30"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pistachios",
+    "category": "Nuts",
+    "subcategory" : "Cashews",
+    "offer" : 10,
+   "images": [
+      "/src/assets/images/images/Product/p6.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 291,
+    "rating": 4.7,
+    "description": "Pistachios are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Supports weight management",
+      "Regulates blood sugar levels",
+      "Strengthens bones",
+      "Improves skin health",
+      "Good for brain function",
+      "Helps in digestion",
+      "Boosts heart health",
+      "Rich in antioxidants"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-18"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-12"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-22"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Plain Pistachios",
+    "category": "Nuts",
+    "subcategory" : "Cashews",
+    "offer" : 15,
+    "images": [
+      "/src/assets/images/images/Product/p5.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 306,
+    "rating": 4.6,
+    "description": "Plain Pistachios are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Strengthens bones",
+      "Supports weight management",
+      "Improves skin health",
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-18"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-14"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-04"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-14"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-21"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Walnuts",
+    "category": "Nuts",
+    "subcategory" : "Cashews",
+    "offer" : 35,
+    "images": [
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 239,
+    "rating": 4.6,
+    "description": "Walnuts are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Good for brain function",
+      "Boosts heart health",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Supports weight management",
+      "Strengthens bones",
+      "Rich in antioxidants"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-23"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-23"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-05"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-15"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Anjeer/Figs",
+    "category": "DryFruits",
+    "subcategory" : "Dates",
+    "offer" : 5,
+    "images": [
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 275,
+    "rating": 4.8,
+    "description": "Anjeer/Figs are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Good for brain function",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-16"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-04"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-21"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-14"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Black Dates",
+    "category": "Dates",
+    "subcategory" : "Dates",
+    "offer" : 20,
+   "images": [
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 246,
+    "rating": 4.8,
+    "description": "Black Dates are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Helps in digestion",
+      "Regulates blood sugar levels",
+      "Supports weight management",
+      "Boosts heart health",
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-05"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-23"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-24"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-02"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-23"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Safawi Dates",
+    "category": "Dates",
+    "subcategory" : "Dates",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p1.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 404,
+    "rating": 4.6,
+    "description": "Safawi Dates are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Good for brain function",
+      "Supports weight management",
+      "Boosts heart health",
+      "Helps in digestion",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-07"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-26"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-06"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-13"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Kimia Dates",
+    "category": "Dates",
+    "subcategory" : "Dates",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 443,
+    "rating": 4.7,
+    "description": "Kimia Dates are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Regulates blood sugar levels",
+      "Rich in antioxidants",
+      "Supports weight management",
+      "Good for brain function",
+      "Boosts heart health",
+      "Improves skin health",
+      "Strengthens bones",
+      "Helps in digestion"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-07"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-05"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-16"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-01"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Black Raisins Seed",
+    "category": "Raisins",
+    "subcategory" : "Raisins",
+    "offer" : 20,
+   "images": [
+      "/src/assets/images/images/Product/p5.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 289,
+    "rating": 4.4,
+    "description": "Black Raisins Seed are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Helps in digestion",
+      "Supports weight management",
+      "Strengthens bones",
+      "Regulates blood sugar levels",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-19"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-14"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-27"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Yellow Raisins",
+    "category": "Raisins",
+    "subcategory" : "Raisins",
+    "offer" : 20,
+   "images": [
+      "/src/assets/images/images/Product/p6.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 296,
+    "rating": 4.4,
+    "description": "Yellow Raisins are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Regulates blood sugar levels",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Good for brain function",
+      "Supports weight management",
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-07"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-13"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Kiwi Green",
+    "category": "DryFruits",
+    "subcategory" : "Raisins",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p9.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 410,
+    "rating": 4.6,
+    "description": "Kiwi Green are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Improves skin health",
+      "Good for brain function",
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Supports weight management",
+      "Strengthens bones"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-09"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-24"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-24"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-14"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Almond Gum",
+    "category": "Ayurvedic",
+    "subcategory" : "Walnuts",
+    "offer" : 20,
+   "images": [
+      "/src/assets/images/images/Product/p5.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 291,
+    "rating": 4.8,
+    "description": "Almond Gum are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Supports weight management",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-12"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-17"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-25"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-17"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-30"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-27"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-05"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Flax Seeds",
+    "category": "Seeds",
+    "subcategory" : "Walnuts",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 342,
+    "rating": 4.9,
+    "description": "Flax Seeds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Supports weight management",
+      "Helps in digestion",
+      "Good for brain function",
+      "Improves skin health",
+      "Strengthens bones"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-07"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-05"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-18"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Pumpkin Seeds",
+    "category": "Seeds",
+    "subcategory" : "Walnuts",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 409,
+    "rating": 4.9,
+    "description": "Pumpkin Seeds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Improves skin health",
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Good for brain function",
+      "Boosts heart health",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-27"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-26"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-14"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-10"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-20"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Sun Flower Seeds",
+    "category": "Seeds",
+    "subcategory" : "Pistachios",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p7.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 258,
+    "rating": 4.8,
+    "description": "Sun Flower Seeds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Rich in antioxidants",
+      "Good for brain function",
+      "Supports weight management",
+      "Improves skin health",
+      "Regulates blood sugar levels"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-04"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-30"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-06"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Watermelon Seeds",
+    "category": "Seeds",
+    "subcategory" : "Pistachios",
+    "offer" : 20,
+   "images": [
+      "/src/assets/images/images/Product/p6.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 269,
+    "rating": 4.7,
+    "description": "Watermelon Seeds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Regulates blood sugar levels",
+      "Rich in antioxidants",
+      "Strengthens bones",
+      "Improves skin health",
+      "Supports weight management",
+      "Good for brain function",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-29"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-07"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-09"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-04"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-11"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-26"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Chia Seeds",
+    "category": "Seeds",
+    "subcategory" : "Pistachios",
+    "offer" : 20,
+    "images": [
+      "/src/assets/images/images/Product/p1.png",
+      "/src/assets/images/images/Product/p2.png",
+      "/src/assets/images/images/Product/p3.png",
+      "/src/assets/images/images/Product/p4.png",
+      "/src/assets/images/images/Product/p5.png"
+    ],
+    "MRP_price": 382,
+    "rating": 4.7,
+    "description": "Chia Seeds are premium quality, packed with nutrition and full of natural flavor. Ideal for daily snacking, cooking, or as a healthy gift option. A great choice for those seeking a balanced, nutrient-rich diet.",
+    "health_benefits": [
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Good for brain function",
+      "Strengthens bones",
+      "Supports weight management",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      100,
+      250,
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-27"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-30"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-11"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-26"
+      }
+    ]
+  },{
+    "id": 20,
+    "name": "Healthy Combo Pack 1",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1007,
+    "rating": 4.5,
+    "description": "Healthy Combo Pack 1 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Supports weight management",
+      "Good for brain function",
+      "Strengthens bones",
+      "Boosts heart health",
+      "Regulates blood sugar levels",
+      "Rich in antioxidants",
+      "Helps in digestion",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-09"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-21"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-06"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-29"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-26"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-23"
+      }
+    ],
+    "type": "Festive",
+    "offer": "Free shipping on 500gm and above",
+    "combos": [
+      "Plain Pistachios - 250g",
+      "Anjeer/Figs - 250g",
+      "Kiwi Green - 250g",
+      "Almonds - 500g",
+      "Chia Seeds - 500g",
+      "Pistachios - 250g"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Healthy Combo Pack 2",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1045,
+    "rating": 4.6,
+    "description": "Healthy Combo Pack 2 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Rich in antioxidants",
+      "Helps in digestion",
+      "Supports weight management",
+      "Regulates blood sugar levels",
+      "Boosts heart health",
+      "Improves skin health",
+      "Strengthens bones",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-01"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-16"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-21"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-19"
+      }
+    ],
+    "type": "Festive",
+    "offer": "Combo Pack: Buy 3, Get 15% Off",
+    "combos": [
+      "Kiwi Green - 250g",
+      "Yellow Raisins - 250g",
+      "Black Dates - 250g",
+      "Cashews - 250g"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Healthy Combo Pack 3",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 767,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 3 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Regulates blood sugar levels",
+      "Supports weight management",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Improves skin health",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-27"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-07"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-13"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-19"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-25"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-17"
+      }
+    ],
+    "type": "Festive",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Pistachios - 250g",
+      "California Almonds - 500g",
+      "Kiwi Green - 500g",
+      "Almond Gum 250g"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Healthy Combo Pack 4",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 626,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 4 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Improves skin health",
+      "Supports weight management",
+      "Regulates blood sugar levels",
+      "Strengthens bones",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Helps in digestion"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-07"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-19"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-10"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-01"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-03"
+      }
+    ],
+    "type": "Festive",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Black Raisins Seed - 500g",
+      "Walnuts - 250g",
+      "Sun Flower Seeds - 500g",
+      "California Almonds - 250g",
+      "Almond Gum 500g"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Healthy Combo Pack 5",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1056,
+    "rating": 4.4,
+    "description": "Healthy Combo Pack 5 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Improves skin health",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Strengthens bones",
+      "Supports weight management",
+      "Helps in digestion",
+      "Boosts heart health",
+      "Regulates blood sugar levels"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-16"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-19"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-26"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-18"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-09"
+      }
+    ],
+    "type": "Festive",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Almond Gum - 500g",
+      "Black Raisins Seed - 250g",
+      "Sun Flower Seeds - 500g",
+      "Plain Pistachios - 500g",
+      "Almonds - 500g",
+      "Kiwi Green 500g"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Healthy Combo Pack 6",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 719,
+    "rating": 4.4,
+    "description": "Healthy Combo Pack 6 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Boosts heart health",
+      "Helps in digestion",
+      "Strengthens bones",
+      "Good for brain function",
+      "Supports weight management",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-08"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-18"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-12"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-07"
+      }
+    ],
+    "type": "Family",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Kiwi Green - 250g",
+      "Watermelon Seeds - 500g",
+      "Safawi Dates - 250g",
+      "Pistachios - 250g",
+      "Yellow Raisins 250g"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Healthy Combo Pack 7",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1076,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 7 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Good for brain function",
+      "Supports weight management",
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Strengthens bones"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-22"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-02"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-18"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-08"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-27"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-20"
+      }
+    ],
+    "type": "Family",
+    "offer": "Flat \u20b950 off on prepaid orders",
+    "combos": [
+      "Kimia Dates - 500g",
+      "Chia Seeds - 500g",
+      "Kiwi Green - 250g",
+      "Plain Pistachios - 500g",
+      "Almonds 500g"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Healthy Combo Pack 8",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 981,
+    "rating": 4.6,
+    "description": "Healthy Combo Pack 8 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Improves skin health",
+      "Helps in digestion",
+      "Good for brain function",
+      "Regulates blood sugar levels",
+      "Boosts heart health",
+      "Supports weight management",
+      "Strengthens bones",
+      "Rich in antioxidants"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-01"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-01"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-28"
+      }
+    ],
+    "type": "Family",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Chia Seeds - 250g",
+      "Anjeer/Figs - 250g",
+      "Watermelon Seeds - 250g",
+      "California Almonds - 500g",
+      "Plain Pistachios - 250g",
+      "Black Raisins Seed 500g"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Healthy Combo Pack 9",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 977,
+    "rating": 4.5,
+    "description": "Healthy Combo Pack 9 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Boosts heart health",
+      "Good for brain function",
+      "Improves skin health",
+      "Supports weight management",
+      "Strengthens bones"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-27"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-14"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-15"
+      }
+    ],
+    "type": "Family",
+    "offer": "Free shipping on 500gm and above",
+    "combos": [
+      "Flax Seeds --500g",
+      "Kimia Dates - 500g",
+      "Sun Flower Seeds - 500g",
+      "Chia Seeds - 500g",
+      "Pumpkin Seeds 250g"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Healthy Combo Pack 10",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 845,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 10 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Improves skin health",
+      "Helps in digestion",
+      "Supports weight management",
+      "Strengthens bones",
+      "Regulates blood sugar levels"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-21"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-10"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-24"
+      }
+    ],
+    "type": "Family",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Cashews - 250g",
+      "Pistachios - 250g",
+      "Watermelon Seeds - 500g",
+      "Plain Pistachios - 500g",
+      "Almonds - 250g",
+      "Flax Seeds 250g"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Healthy Combo Pack 11",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1030,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 11 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Supports weight management",
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Regulates blood sugar levels",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-09"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-26"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-06"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-30"
+      }
+    ],
+    "type": "Diet",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Pumpkin Seeds - 250g",
+      "Chia Seeds - 500g",
+      "Cashews - 500g",
+      "Pistachios - 250g"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Healthy Combo Pack 12",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 910,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 12 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Boosts heart health",
+      "Helps in digestion",
+      "Supports weight management",
+      "Improves skin health",
+      "Regulates blood sugar levels",
+      "Rich in antioxidants",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-24"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-09"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-10"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-18"
+      }
+    ],
+    "type": "Diet",
+    "offer": "Flat \u20b950 off on prepaid orders",
+    "combos": [
+      "Yellow Raisins - 250g",
+      "Kimia Dates - 500g",
+      "Chia Seeds - 500g",
+      "Watermelon Seeds - 250g",
+      "Plain Pistachios - 500g",
+      "Almonds 500g"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Healthy Combo Pack 13",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 951,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 13 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Helps in digestion",
+      "Improves skin health",
+      "Regulates blood sugar levels",
+      "Boosts heart health",
+      "Good for brain function",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-29"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-19"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-09"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-05"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-28"
+      }
+    ],
+    "type": "Diet",
+    "offer": "Flat \u20b950 off on prepaid orders",
+    "combos": [
+      "Almonds - 250g",
+      "Safawi Dates - 250g",
+      "Chia Seeds - 250g",
+      "Almond Gum - 500g",
+      "Flax Seeds - 250g",
+      "Anjeer/Figs 250g"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Healthy Combo Pack 14",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 846,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 14 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Regulates blood sugar levels",
+      "Rich in antioxidants",
+      "Improves skin health",
+      "Helps in digestion",
+      "Strengthens bones",
+      "Supports weight management",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-05"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-05"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-26"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-18"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-10"
+      }
+    ],
+    "type": "Diet",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Almond Gum - 500g",
+      "Plain Pistachios - 250g",
+      "Safawi Dates - 250g",
+      "Anjeer/Figs 500g"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Healthy Combo Pack 15",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1066,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 15 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Good for brain function",
+      "Regulates blood sugar levels",
+      "Boosts heart health",
+      "Supports weight management",
+      "Helps in digestion",
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-20"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-29"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-27"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-09"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-30"
+      }
+    ],
+    "type": "Diet",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Anjeer/Figs - 250g",
+      "Kiwi Green - 500g",
+      "Cashews - 500g",
+      "Chia Seeds 250g"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Healthy Combo Pack 16",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 727,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 16 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Good for brain function",
+      "Helps in digestion",
+      "Strengthens bones",
+      "Boosts heart health",
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-17"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-01"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-17"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-09"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-09"
+      }
+    ],
+    "type": "Premium",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Chia Seeds - 500g",
+      "Almond Gum - 500g",
+      "Pistachios - 500g",
+      "Kimia Dates 500g"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Healthy Combo Pack 17",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 734,
+    "rating": 4.6,
+    "description": "Healthy Combo Pack 17 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Improves skin health",
+      "Supports weight management",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Strengthens bones",
+      "Regulates blood sugar levels",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-13"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-23"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-08"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-13"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-15"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Combo Pack: Buy 3, Get 15% Off",
+    "combos": [
+      "Anjeer/Figs - 500g",
+      "Cashews - 500g",
+      "Almond Gum - 250g",
+      "Yellow Raisins 250g"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Healthy Combo Pack 18",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 775,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 18 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Improves skin health",
+      "Regulates blood sugar levels",
+      "Good for brain function",
+      "Strengthens bones",
+      "Helps in digestion",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-05"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-03"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-13"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-10"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Flat \u20b950 off on prepaid orders",
+    "combos": [
+      "California Almonds - 250g",
+      "Flax Seeds - 500g",
+      "Cashews - 250g",
+      "Black Dates - 500g",
+      "Yellow Raisins 500g"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Healthy Combo Pack 19",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 917,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 19 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Good for brain function",
+      "Improves skin health",
+      "Boosts heart health",
+      "Rich in antioxidants",
+      "Strengthens bones",
+      "Regulates blood sugar levels",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-20"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-20"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-13"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-24"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-01"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Anjeer/Figs - 500g",
+      "Watermelon Seeds - 250g",
+      "Kimia Dates - 250g",
+      "Almond Gum - 500g",
+      "Kiwi Green - 500g",
+      "California Almonds 500g"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Healthy Combo Pack 20",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1055,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 20 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Supports weight management",
+      "Good for brain function",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Strengthens bones",
+      "Boosts heart health",
+      "Improves skin health",
+      "Helps in digestion"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-12"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-23"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-06"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-17"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-30"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-07"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Free shipping on 500gm and above",
+    "combos": [
+      "Almond Gum - 250g",
+      "Plain Pistachios - 500g",
+      "Pistachios - 250g",
+      "Almonds - 250g",
+      "Chia Seeds 250g"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Healthy Combo Pack 21",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1082,
+    "rating": 4.6,
+    "description": "Healthy Combo Pack 21 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Good for brain function",
+      "Supports weight management",
+      "Helps in digestion",
+      "Regulates blood sugar levels",
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Improves skin health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-28"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-14"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-17"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-11"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-19"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-15"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-02"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-13"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Flat \u20b950 off on prepaid orders",
+    "combos": [
+      "Sun Flower Seeds - 500g",
+      "Yellow Raisins - 500g",
+      "Plain Pistachios - 250g",
+      "Black Dates - 500g",
+      "Almonds - 500g",
+      "Almond Gum 500g"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Healthy Combo Pack 22",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 767,
+    "rating": 4.6,
+    "description": "Healthy Combo Pack 22 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Regulates blood sugar levels",
+      "Helps in digestion",
+      "Good for brain function",
+      "Boosts heart health",
+      "Strengthens bones",
+      "Improves skin health",
+      "Rich in antioxidants",
+      "Supports weight management"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-12"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-12"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-26"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-10"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-26"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-10"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Combo Pack: Buy 3, Get 15% Off",
+    "combos": [
+      "Kimia Dates - 250g",
+      "California Almonds - 500g",
+      "Plain Pistachios - 250g",
+      "Pumpkin Seeds - 500g",
+      "Kiwi Green 500g"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Healthy Combo Pack 23",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 709,
+    "rating": 4.8,
+    "description": "Healthy Combo Pack 23 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Improves skin health",
+      "Boosts heart health",
+      "Helps in digestion",
+      "Supports weight management",
+      "Strengthens bones",
+      "Rich in antioxidants",
+      "Good for brain function",
+      "Regulates blood sugar levels"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-03-25"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-21"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-26"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-22"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-16"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-13"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-14"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Pistachios - 250g",
+      "Pumpkin Seeds - 500g",
+      "Black Dates - 250g",
+      "California Almonds 500g"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Healthy Combo Pack 24",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 971,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 24 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Strengthens bones",
+      "Supports weight management",
+      "Rich in antioxidants",
+      "Boosts heart health",
+      "Helps in digestion",
+      "Improves skin health",
+      "Regulates blood sugar levels",
+      "Good for brain function"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-25"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-03-31"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-03-14"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-03-14"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-04-03"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-04-25"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-03-26"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-03-08"
+      }
+    ],
+    "type": "Premium",
+    "offer": "10% off on orders above \u20b91000",
+    "combos": [
+      "Kimia Dates - 250g",
+      "Black Raisins Seed - 250g",
+      "Pumpkin Seeds - 250g",
+      "Almond Gum - 500g",
+      "Walnuts - 250g",
+      "California Almonds 250g"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Healthy Combo Pack 25",
+    "category": "Combo",
+    "images": [
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png",
+      "/src/assets/images/images/combo.png"
+    ],
+    "MRP_price": 1037,
+    "rating": 4.7,
+    "description": "Healthy Combo Pack 25 includes a selection of nutritious dry fruits and seeds. Great for gifting or daily health needs.",
+    "health_benefits": [
+      "Helps in digestion",
+      "Strengthens bones",
+      "Supports weight management",
+      "Rich in antioxidants",
+      "Regulates blood sugar levels",
+      "Improves skin health",
+      "Good for brain function",
+      "Boosts heart health"
+    ],
+    "packing_sizes": [
+      500,
+      1000
+    ],
+    "reviews": [
+      {
+        "customer": "Anita Rao",
+        "review": "Fresh and tasty!",
+        "date": "2025-04-02"
+      },
+      {
+        "customer": "Rahul Mehta",
+        "review": "Great quality and packing.",
+        "date": "2025-04-20"
+      },
+      {
+        "customer": "Deepika Sharma",
+        "review": "Good for health and energy.",
+        "date": "2025-04-27"
+      },
+      {
+        "customer": "Vikram Jain",
+        "review": "Excellent value for money.",
+        "date": "2025-04-07"
+      },
+      {
+        "customer": "Sonal Verma",
+        "review": "Highly recommended.",
+        "date": "2025-03-29"
+      },
+      {
+        "customer": "Rakesh Nair",
+        "review": "A healthy snack option.",
+        "date": "2025-03-28"
+      },
+      {
+        "customer": "Kavya Menon",
+        "review": "Rich in taste and nutrients.",
+        "date": "2025-04-15"
+      },
+      {
+        "customer": "Manoj Pillai",
+        "review": "Very satisfied with the purchase.",
+        "date": "2025-04-01"
+      }
+    ],
+    "type": "Premium",
+    "offer": "Buy 1 Get 1 Free (Limited Time)",
+    "combos": [
+      "Kimia Dates - 250g",
+      "Sun Flower Seeds - 250g",
+      "Watermelon Seeds - 250g",
+      "Black Raisins Seed - 250g",
+      "Cashews - 500g",
+      "Almonds 500g"
+    ]
+  }
+]
